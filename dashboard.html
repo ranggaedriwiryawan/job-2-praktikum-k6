@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link href="output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gradient-to-r from-cyan-700 via-lime-300 to-yellow-200 font-sans min-h-screen">
+
+    <header class="text-center bg-cyan-900 p-6 shadow-md">
+        <h1 class="text-3xl font-bold text-white tracking-wide drop-shadow-sm">Dashboard Monitoring Sistem</h1>
+    </header>
+
+    <main class="p-6 space-y-6 max-w-3xl mx-auto">
+
+        <!-- Sensor Section -->
+        <div class="bg-white rounded-xl shadow-lg p-6 border-l-4 border-lime-500">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">Parameter Sensor</h2>
+            <div class="text-gray-700 mb-2">Suhu: <span id="suhu" class="font-semibold text-indigo-600">30°C</span></div>
+            <div class="text-gray-700 mb-2">Kelembaban: <span id="kelembaban" class="font-semibold text-indigo-600">60%</span></div>
+            <div class="text-gray-700">Tegangan: <span id="tegangan" class="font-semibold text-indigo-600">12V</span></div>
+        </div>
+
+        <!-- Control Section -->
+        <div class="bg-gradient-to-br from-lime-600 to-emerald-400 text-white rounded-xl shadow-lg p-6">
+            <h2 class="text-xl font-bold mb-4">Kontrol Aktuator</h2>
+
+            <div class="flex items-center gap-4 mb-3">
+                <span class="w-24 font-medium">Pompa:</span>
+                <button id="pompaBtn" onclick="toggleAktuator('Pompa')" class="bg-red-600 hover:bg-green-600 px-5 py-2 rounded-lg font-semibold transition duration-200 shadow">ON</button>
+            </div>
+
+            <div class="flex items-center gap-4 mb-3">
+                <span class="w-24 font-medium">Kipas:</span>
+                <button id="kipasBtn" onclick="toggleAktuator('Kipas')" class="bg-red-600 hover:bg-green-600 px-5 py-2 rounded-lg font-semibold transition duration-200 shadow">ON</button>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <span class="w-24 font-medium">Lampu:</span>
+                <button id="lampuBtn" onclick="toggleAktuator('Lampu')" class="bg-red-600 hover:bg-green-600 px-5 py-2 rounded-lg font-semibold transition duration-200 shadow">ON</button>
+            </div>
+        </div>
+
+        <!-- Log Section -->
+        <div class="bg-white rounded-xl shadow-lg p-6 border-t-4 border-yellow-400">
+            <h2 class="text-xl font-bold text-gray-800 mb-4">Log Aktivitas</h2>
+            <ul id="logAktivitas" class="list-disc pl-5 text-gray-700 space-y-1">
+                <li>Sistem siap digunakan.</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+
+</html>
