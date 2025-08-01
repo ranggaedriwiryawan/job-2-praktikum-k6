@@ -8,5 +8,9 @@
         "test": "echo \"Error: no test specified\" && exit 1",
         "tail-dev": "tailwindcss -i ./src/input.css -o ./output.css --watch",
         "tail-prod": "tailwindcss -i ./src/input.css -o ./output.css --minify"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^5.1.0"
     }
 }
